@@ -99,7 +99,7 @@ class Settings(BaseSettings):
     # =======================================================================
     #   MCP Config (personal bearer tokens)
     mcp_enabled: bool = True
-    mcp_token_lifetime_days: int = Field(default=365, ge=1, le=365)
+    mcp_token_lifetime_days: int = Field(default=365, ge=1, le=10000)
 
     # =======================================================================
     #   Polarion Config
